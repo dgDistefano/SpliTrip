@@ -11,8 +11,8 @@
   <meta name="apple-mobile-web-app-title" content="Splitrip" />
   <link rel="manifest" href="/WayLocal/manifest.json?v=20261124" />
 
-  <link id="dynamicFavicon" rel="icon" type="image/png" href="/WayLocal/icon-192.png?v=20261124" />
-  <link id="dynamicAppleIcon" rel="apple-touch-icon" sizes="180x180" href="/WayLocal/icon-192.png?v=20261124" />
+  <link id="dynamicFavicon" rel="icon" type="image/png" href="./Icona_splittrip.png?v=20261124" />
+  <link id="dynamicAppleIcon" rel="apple-touch-icon" sizes="180x180" href="./Icona_splittrip.png?v=20261124" />
 
   <style>
     :root,
@@ -188,6 +188,8 @@
       width: 36px;
       height: 36px;
       border-radius: 10px;
+      object-fit: cover;
+      display: block;
       flex-shrink: 0;
       box-shadow: 0 6px 16px rgba(2, 132, 199, 0.28);
     }
@@ -316,6 +318,7 @@
       width: 78px;
       height: 78px;
       border-radius: 20px;
+      object-fit: cover;
       margin: 0 auto 14px;
       display: block;
       box-shadow: 0 14px 28px rgba(2, 132, 199, 0.32);
@@ -376,7 +379,6 @@
       border-color: transparent;
     }
 
-    /* Tabs dettaglio viaggio */
     .detail-tabs {
       display: flex;
       gap: 8px;
@@ -1021,31 +1023,7 @@
 
   <div id="inviteGateSection" class="invite-gate-wrap">
     <div class="invite-card">
-      <svg class="welcome-icon" viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <defs>
-          <linearGradient id="invBg" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#0b132b" />
-            <stop offset="55%" stop-color="#1d4ed8" />
-            <stop offset="100%" stop-color="#0ea5e9" />
-          </linearGradient>
-          <linearGradient id="invCard" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stop-color="#ffffff" />
-            <stop offset="100%" stop-color="#f8fafc" />
-          </linearGradient>
-          <linearGradient id="invCoral" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stop-color="#f97316" />
-            <stop offset="100%" stop-color="#fb7185" />
-          </linearGradient>
-        </defs>
-        <rect width="192" height="192" rx="46" fill="url(#invBg)" />
-        <rect x="24" y="34" width="144" height="124" rx="24" fill="url(#invCard)" />
-        <path d="M68 64 C68 57.5 62.5 53.5 55.5 53.5 C48.5 53.5 43 57.5 43 63.5 C43 69.5 49 72.5 56.5 74.5 C64 76.5 69.5 80 69.5 87 C69.5 93.5 63.5 98 55.5 98 C47.5 98 42 93.8 41.5 88"
-              fill="none" stroke="#1d4ed8" stroke-width="6.5" stroke-linecap="round" />
-        <path d="M128 50 C117.5 50 109.5 58 109.5 68.5 C109.5 82.5 128 98 128 98 C128 98 146.5 82.5 146.5 68.5 C146.5 58 138.5 50 128 50 Z"
-              fill="#0284c7" />
-        <rect x="40" y="124" width="50" height="9" rx="4.5" fill="#1d4ed8" fill-opacity="0.85" />
-        <rect x="102" y="124" width="50" height="9" rx="4.5" fill="url(#invCoral)" />
-      </svg>
+      <img class="splitrip-logo-img welcome-icon" src="./Icona_splittrip.png" alt="Logo Splitrip" />
       <h1>Accesso riservato Splitrip</h1>
       <p>Inserisci il codice d'invito per sbloccare l'applicazione.</p>
       <form id="inviteForm" class="invite-form">
@@ -1061,36 +1039,7 @@
 
     <header class="topbar">
       <div class="brand" id="brandHomeBtn" title="Torna all'elenco viaggi">
-        <svg id="brandSvg" class="brand-icon" viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <defs>
-            <linearGradient id="hdrBg" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#0b132b" />
-              <stop offset="55%" stop-color="#1d4ed8" />
-              <stop offset="100%" stop-color="#0ea5e9" />
-            </linearGradient>
-            <linearGradient id="hdrCard" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#ffffff" />
-              <stop offset="100%" stop-color="#f8fafc" />
-            </linearGradient>
-            <linearGradient id="hdrCoral" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#f97316" />
-              <stop offset="100%" stop-color="#fb7185" />
-            </linearGradient>
-          </defs>
-          <rect width="192" height="192" rx="46" fill="url(#hdrBg)" />
-          <circle cx="152" cy="34" r="64" fill="#38bdf8" fill-opacity="0.16" />
-          <rect x="24" y="34" width="144" height="124" rx="24" fill="url(#hdrCard)" />
-          <line x1="96" y1="50" x2="96" y2="104" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
-          <path d="M68 64 C68 57.5 62.5 53.5 55.5 53.5 C48.5 53.5 43 57.5 43 63.5 C43 69.5 49 72.5 56.5 74.5 C64 76.5 69.5 80 69.5 87 C69.5 93.5 63.5 98 55.5 98 C47.5 98 42 93.8 41.5 88"
-                fill="none" stroke="#1d4ed8" stroke-width="6.5" stroke-linecap="round" />
-          <path d="M74 78 C84 78 90 73 102 73" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="4 5" />
-          <path d="M128 50 C117.5 50 109.5 58 109.5 68.5 C109.5 82.5 128 98 128 98 C128 98 146.5 82.5 146.5 68.5 C146.5 58 138.5 50 128 50 Z"
-                fill="#0284c7" />
-          <circle cx="128" cy="68.5" r="5.5" fill="#ffffff" />
-          <line x1="40" y1="114" x2="152" y2="114" stroke="#f1f5f9" stroke-width="2" />
-          <rect x="40" y="124" width="50" height="9" rx="4.5" fill="#1d4ed8" fill-opacity="0.85" />
-          <rect x="102" y="124" width="50" height="9" rx="4.5" fill="url(#hdrCoral)" />
-        </svg>
+        <img id="brandLogoImg" class="splitrip-logo-img brand-icon" src="./Icona_splittrip.png" alt="Splitrip" />
         <div>
           <div class="brand-title">Splitrip</div>
           <div class="brand-sub">Pianificazione, itinerari e spese in EUR</div>
@@ -1154,36 +1103,7 @@
 
     <main class="container">
       <section class="welcome-box hidden" id="welcomeSection">
-        <svg class="welcome-icon" viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <defs>
-            <linearGradient id="welBg" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#0b132b" />
-              <stop offset="55%" stop-color="#1d4ed8" />
-              <stop offset="100%" stop-color="#0ea5e9" />
-            </linearGradient>
-            <linearGradient id="welCard" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#ffffff" />
-              <stop offset="100%" stop-color="#f8fafc" />
-            </linearGradient>
-            <linearGradient id="welCoral" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#f97316" />
-              <stop offset="100%" stop-color="#fb7185" />
-            </linearGradient>
-          </defs>
-          <rect width="192" height="192" rx="46" fill="url(#welBg)" />
-          <circle cx="152" cy="34" r="64" fill="#38bdf8" fill-opacity="0.16" />
-          <rect x="24" y="34" width="144" height="124" rx="24" fill="url(#welCard)" />
-          <line x1="96" y1="50" x2="96" y2="104" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round" />
-          <path d="M68 64 C68 57.5 62.5 53.5 55.5 53.5 C48.5 53.5 43 57.5 43 63.5 C43 69.5 49 72.5 56.5 74.5 C64 76.5 69.5 80 69.5 87 C69.5 93.5 63.5 98 55.5 98 C47.5 98 42 93.8 41.5 88"
-                fill="none" stroke="#1d4ed8" stroke-width="6.5" stroke-linecap="round" />
-          <path d="M74 78 C84 78 90 73 102 73" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="4 5" />
-          <path d="M128 50 C117.5 50 109.5 58 109.5 68.5 C109.5 82.5 128 98 128 98 C128 98 146.5 82.5 146.5 68.5 C146.5 58 138.5 50 128 50 Z"
-                fill="#0284c7" />
-          <circle cx="128" cy="68.5" r="5.5" fill="#ffffff" />
-          <line x1="40" y1="114" x2="152" y2="114" stroke="#f1f5f9" stroke-width="2" />
-          <rect x="40" y="124" width="50" height="9" rx="4.5" fill="#1d4ed8" fill-opacity="0.85" />
-          <rect x="102" y="124" width="50" height="9" rx="4.5" fill="url(#welCoral)" />
-        </svg>
+        <img class="splitrip-logo-img welcome-icon" src="./Icona_splittrip.png" alt="Logo Splitrip" />
         <h1>Benvenuti su Splitrip</h1>
         <p>Pianifica preventivi e voli, organizza le tappe con mappe e dividi tutte le spese con il tuo gruppo in Euro.</p>
         <button class="btn btn-primary" id="welcomeCreateBtn" type="button">+ Crea il tuo primo viaggio</button>
@@ -1230,7 +1150,6 @@
           </div>
         </div>
 
-        <!-- SELETTORE SEZIONI VIAGGIO: PANORAMICA/SPESE vs PIANIFICA VIAGGIO -->
         <div class="detail-tabs" role="tablist" aria-label="Sezioni del viaggio">
           <button type="button" class="detail-tab-btn active" id="tabExpensesBtn" data-detail-tab="expenses" role="tab" aria-selected="true">
             💶 Spese, Quote &amp; Itinerario
@@ -1254,7 +1173,6 @@
           </div>
         </div>
 
-        <!-- TAB 1: SPESE, QUOTE & ITINERARIO -->
         <div id="tripExpensesView">
           <div class="stats-row">
             <div class="stat-box">
@@ -1328,7 +1246,6 @@
             </div>
 
             <div style="display:flex;flex-direction:column;gap:18px;">
-              <!-- SEZIONE 2.1: TAPPE E CHECKLIST ITINERARIO CON SELETTORE TAPPA/META vs CHECK E GOOGLE MAPS -->
               <div class="sub-card">
                 <h3>Tappe e checklist itinerario</h3>
                 <ul class="list-clean" id="stopsList"></ul>
@@ -1357,7 +1274,6 @@
           </div>
         </div>
 
-        <!-- TAB 2: PIANIFICA VIAGGIO (PREVENTIVI CON LINK + MONITORAGGIO VOLI E PREZZI) -->
         <div id="tripPlanView" class="hidden">
           <div class="stats-row">
             <div class="stat-box">
@@ -1378,7 +1294,6 @@
           </div>
 
           <div class="grid-2">
-            <!-- PREVENTIVI CON LINK (HOTEL, ATTRAZIONI A PAGAMENTO, MEZZI) -->
             <div class="sub-card">
               <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;flex-wrap:wrap;">
                 <h3 style="margin:0;">📋 Preventivi &amp; Link (Hotel, Attrazioni, Mezzi)</h3>
@@ -1412,7 +1327,6 @@
               </form>
             </div>
 
-            <!-- MONITORAGGIO VOLI E PREZZI -->
             <div class="sub-card">
               <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;flex-wrap:wrap;">
                 <h3 style="margin:0;">✈️ Monitoraggio Voli &amp; Prezzi</h3>
@@ -1492,6 +1406,16 @@
   </div>
 
   <script>
+    const SPLITRIP_LOGO_SRC = './Icona_splittrip.png';
+
+    function applySplitripLogoSrc() {
+      document.querySelectorAll('.splitrip-logo-img').forEach(img => {
+        if (img.getAttribute('src') !== SPLITRIP_LOGO_SRC) {
+          img.setAttribute('src', SPLITRIP_LOGO_SRC);
+        }
+      });
+    }
+
     const STORAGE_KEY = 'splitrip_data_v6';
     const ALLOWED_APP_THEMES = ['dark', 'light', 'ocean', 'sunset', 'forest'];
 
@@ -1707,7 +1631,7 @@
     let catalogSearch = '';
     let expenseCategoryFilter = 'all';
     let quoteCategoryFilter = 'all';
-    let activeDetailTab = 'expenses'; // 'expenses' | 'plan'
+    let activeDetailTab = 'expenses';
     let toastTimer = null;
 
     function showToast(msg) {
@@ -2277,7 +2201,6 @@
     function renderPlanningSection(active) {
       const rate = Number(active.eurPerUnit) > 0 ? Number(active.eurPerUnit) : 1;
 
-      // Statistiche pianificazione
       const quotesTotalEur = active.quotes.reduce((acc, q) => {
         const eur = q.originalCurrency === 'EUR' ? q.originalAmount : (q.originalAmount * rate);
         return acc + eur;
@@ -2293,7 +2216,6 @@
       document.getElementById('planFlightsCountSub').textContent = `${active.flights.length} ${active.flights.length === 1 ? 'volo monitorato' : 'voli monitorati'}`;
       document.getElementById('planCombinedTotalEur').textContent = formatEur(quotesTotalEur + bestFlightEur);
 
-      // Lista preventivi
       const quotesList = document.getElementById('quotesList');
       quotesList.innerHTML = '';
       const filteredQuotes = active.quotes.filter(q =>
@@ -2417,7 +2339,6 @@
         });
       });
 
-      // Lista monitoraggio voli
       const flightsList = document.getElementById('flightsList');
       flightsList.innerHTML = '';
 
@@ -2820,7 +2741,6 @@
         });
       });
 
-      // Ripartizione per categoria
       const breakdownBox = document.getElementById('categoryBreakdownBox');
       breakdownBox.innerHTML = '';
       const catTotals = {};
@@ -2847,7 +2767,6 @@
         }
       }
 
-      // Tappe e checklist itinerario (con distinzione Tappa/meta vs Check + link Google Maps)
       const stopsList = document.getElementById('stopsList');
       stopsList.innerHTML = '';
       const sortedStops = [...active.stops].sort((a, b) => String(a.date || '9999').localeCompare(String(b.date || '9999')));
@@ -2960,10 +2879,32 @@
 
     function rasterizeBrandIconToPng(size = 192) {
       try {
-        const svgEl = document.getElementById('brandSvg');
-        if (!svgEl) return;
+        const logoEl = document.getElementById('brandLogoImg') || document.getElementById('brandSvg');
+        if (!logoEl) return;
+
+        const applyToLinks = (dataUrl) => {
+          const fav = document.getElementById('dynamicFavicon');
+          const apple = document.getElementById('dynamicAppleIcon');
+          if (fav) fav.href = dataUrl;
+          if (apple) apple.href = dataUrl;
+        };
+
+        if (logoEl.tagName.toLowerCase() === 'img') {
+          const drawImg = () => {
+            const canvas = document.createElement('canvas');
+            canvas.width = size;
+            canvas.height = size;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(logoEl, 0, 0, size, size);
+            applyToLinks(canvas.toDataURL('image/png'));
+          };
+          if (logoEl.complete && logoEl.naturalWidth > 0) drawImg();
+          else logoEl.addEventListener('load', drawImg, { once: true });
+          return;
+        }
+
         const serializer = new XMLSerializer();
-        const svgStr = serializer.serializeToString(svgEl);
+        const svgStr = serializer.serializeToString(logoEl);
         const svgBlob = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
         const url = URL.createObjectURL(svgBlob);
         const img = new Image();
@@ -2974,11 +2915,7 @@
           const ctx = canvas.getContext('2d');
           ctx.drawImage(img, 0, 0, size, size);
           URL.revokeObjectURL(url);
-          const pngUrl = canvas.toDataURL('image/png');
-          const fav = document.getElementById('dynamicFavicon');
-          const apple = document.getElementById('dynamicAppleIcon');
-          if (fav) fav.href = pngUrl;
-          if (apple) apple.href = pngUrl;
+          applyToLinks(canvas.toDataURL('image/png'));
         };
         img.onerror = () => URL.revokeObjectURL(url);
         img.src = url;
@@ -3033,14 +2970,12 @@
       tripModal.classList.remove('open');
     }
 
-    // Event listeners tabs dettaglio
     document.querySelectorAll('[data-detail-tab]').forEach(btn => {
       btn.addEventListener('click', () => {
         setDetailTab(btn.getAttribute('data-detail-tab'));
       });
     });
 
-    // Event listeners catalogo e filtri
     document.getElementById('tripSearchInput').addEventListener('input', (e) => {
       catalogSearch = e.target.value;
       render();
@@ -3065,7 +3000,6 @@
       render();
     });
 
-    // Condividi riepilogo su WhatsApp / Appunti
     document.getElementById('shareSummaryBtn').addEventListener('click', async () => {
       const active = getActiveTrip();
       if (!active) return;
@@ -3105,7 +3039,6 @@
       }
     });
 
-    // Esporta CSV
     document.getElementById('exportCsvBtn').addEventListener('click', () => {
       const active = getActiveTrip();
       if (!active) return;
@@ -3438,7 +3371,6 @@
       showToast('Spesa registrata');
     });
 
-    // Form Tappe / Check con link Google Maps
     document.getElementById('stopTypeSelect').addEventListener('change', updateStopFormUI);
     document.getElementById('stopTitleInput').addEventListener('input', updateStopFormUI);
     document.getElementById('stopLocationInput').addEventListener('input', updateStopFormUI);
@@ -3478,7 +3410,6 @@
       showToast(type === 'tappa' ? 'Tappa aggiunta con link Google Maps' : 'Voce checklist aggiunta');
     });
 
-    // Form Preventivi (Pianifica viaggio)
     document.getElementById('addQuoteForm').addEventListener('submit', (e) => {
       e.preventDefault();
       const active = getActiveTrip();
@@ -3521,7 +3452,6 @@
       showToast('Preventivo aggiunto');
     });
 
-    // Form Monitoraggio Voli (Pianifica viaggio)
     document.getElementById('addFlightForm').addEventListener('submit', (e) => {
       e.preventDefault();
       const active = getActiveTrip();
@@ -3664,6 +3594,7 @@
     function startSplitripApp() {
       if (splitripStarted) return;
       splitripStarted = true;
+      applySplitripLogoSrc();
       populateCurrencySelect('', 'EUR');
       loadState();
       render();
@@ -3688,6 +3619,7 @@
     });
 
     (async function initInviteGate() {
+      applySplitripLogoSrc();
       const urlCode = extractInviteCodeFromUrl();
       if (urlCode) {
         const ok = await verifyAndUnlockInvite(urlCode, true);
